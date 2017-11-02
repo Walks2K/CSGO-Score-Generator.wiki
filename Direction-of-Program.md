@@ -1,2 +1,0 @@
-# My Goals
-Right now I plan to add a simple "round by round" feature that a user can sit through at their own pace to simulate the game as if it was happening live. I plan to make it very basic at first and have it just randomly select a team to win the round but as I continue development slowly make it more complex by adding Sides, official maps with weights towards winning rounds, managing the buy of each team etc to make it feel more authentic instead of just picking out random scores.
